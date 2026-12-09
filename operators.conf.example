@@ -1,0 +1,7 @@
+# Optional: copy to /data/adb/enrp/operators.conf
+# Add one operator per line: PLMN (5 to 6 digits shown by Android/ADB) followed by comma-separated lists
+# A manual rule overrides automatic addition to all lists for that PLMN
+# Lists: nsa, nsa-dss, sa, sa-dss
+# e.g.
+# 22001    nsa,nsa-dss
+# 22003    nsa

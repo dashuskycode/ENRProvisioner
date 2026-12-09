@@ -1,0 +1,2 @@
+# ro.product.model, one per line
+SM-S908B

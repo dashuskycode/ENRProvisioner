@@ -1,0 +1,2 @@
+# Model, bootloader, baseband, one per line
+SM-S908B S908BXXSKGYL3 S908BXXSPGZK3

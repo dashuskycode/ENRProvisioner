@@ -1,0 +1,5 @@
+# copy to /data/adb/enrp/settings.conf to override defaults
+# rebuild when a SIM is enabled or disabled in SIM manager
+ENRP_REBUILD_ON_SIM_STATE_CHANGE=1
+# include the serving PLMN in the available lists while a SIM is roaming
+ENRP_REBUILD_ON_ROAMING=1

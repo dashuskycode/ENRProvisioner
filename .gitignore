@@ -1,0 +1,6 @@
+/dist/
+*.bak
+*.swp
+*~
+*.class
+/omc-decoder.jar
