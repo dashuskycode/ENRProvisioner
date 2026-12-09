@@ -54,7 +54,7 @@ for f in LICENSE.txt module.prop log.sh sim-state.sh baseline.sh post-fs-data.sh
 done
 
 version=$(sed -n 's/^version=//p' "$mod/module.prop")
-normal_zip="Samsung-Fixes-$version.zip"
+normal_zip="ENRProvisioner-$version.zip"
 restore_zip=ENRProvisioner_restore.zip
 (cd "$package" && zip -qr "$out/$normal_zip" ./*)
 (cd "$restore" && zip -qr "$out/$restore_zip" ./*)
